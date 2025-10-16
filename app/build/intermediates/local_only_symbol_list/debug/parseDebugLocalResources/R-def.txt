@@ -1,0 +1,28 @@
+R_DEF: Internal format may change without notice
+local
+color Orange
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable prabowo
+drawable prabowo1
+drawable prabowo2
+id button2
+id button3
+id button4
+id button5
+id button6
+id button7
+id button_watch_video
+id main
+id scrollView_content
+id textView_app_bar
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.Postest2
+style Theme.Postest2
+xml backup_rules
+xml data_extraction_rules
